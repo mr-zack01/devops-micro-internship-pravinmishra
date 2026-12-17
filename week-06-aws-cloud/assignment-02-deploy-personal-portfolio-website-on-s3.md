@@ -48,7 +48,7 @@ Upload the contents of the template folder (not the folder itself) so `index.htm
 
 #### Screenshot 3 — S3 bucket Objects view showing `index.html` at the top or root level
 
-Add your screenshot here.
+<img width="1917" height="802" alt="image" src="https://github.com/user-attachments/assets/e15e7809-4b2e-4b99-bc6d-93e3ed44d414" />
 
 ---
 
