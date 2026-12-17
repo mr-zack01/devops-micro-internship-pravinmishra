@@ -62,7 +62,7 @@ Enable S3 Static Website Hosting with `index.html` as the index document and `er
 
 #### Screenshot 4 — Static website hosting enabled screen showing the Website endpoint
 
-Add your screenshot here.
+<img width="1917" height="960" alt="image" src="https://github.com/user-attachments/assets/64d4345d-cb43-4ad6-a068-3a02fdaad422" />
 
 ---
 
