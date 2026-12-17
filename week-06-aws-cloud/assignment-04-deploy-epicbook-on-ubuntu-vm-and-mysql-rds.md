@@ -86,19 +86,19 @@ Install Node.js, npm, Nginx, and the MySQL client on the instance, and confirm N
 
 #### Screenshot 8 — Output of `node -v` and `npm -v`
 
-Add your screenshot here.
+<img width="857" height="101" alt="image" src="https://github.com/user-attachments/assets/f93e7cb4-ba36-4a4f-b425-6e54ec2257a1" />
 
 ---
 
 #### Screenshot 9 — Output of `systemctl status nginx`
 
-Add your screenshot here.
+<img width="1476" height="443" alt="image" src="https://github.com/user-attachments/assets/71afc963-fe54-4cdf-ba49-1b62a07e140d" />
 
 ---
 
 #### Screenshot 10 — Output of `mysql --version`
 
-Add your screenshot here.
+<img width="855" height="70" alt="image" src="https://github.com/user-attachments/assets/996f5d5f-8b83-4638-a3a2-f9713a980aea" />
 
 ---
 
