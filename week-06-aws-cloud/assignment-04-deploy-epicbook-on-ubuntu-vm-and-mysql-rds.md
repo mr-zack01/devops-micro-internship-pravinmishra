@@ -46,13 +46,13 @@ Create `epicbook-ec2-sg` (SSH from your IP, HTTP/HTTPS public) and `epicbook-rds
 
 #### Screenshot 4 — EC2 security-group inbound rules showing ports and sources
 
-Add your screenshot here.
+<img width="1910" height="867" alt="image" src="https://github.com/user-attachments/assets/8a173d60-f091-465f-8f79-0d2f9da6e118" />
 
 ---
 
 #### Screenshot 5 — RDS security-group inbound rule showing MySQL 3306 allowed from the EC2 security group
 
-Add your screenshot here.
+<img width="1908" height="873" alt="image" src="https://github.com/user-attachments/assets/82e58ca6-56d3-4e91-8bff-0395afc64c5e" />
 
 ---
 
@@ -66,13 +66,13 @@ Launch an Ubuntu 20.04 instance in the public subnet with `epicbook-ec2-sg` atta
 
 #### Screenshot 6 — EC2 instance summary showing the public IPv4 address, subnet, and security group
 
-Add your screenshot here.
+<img width="1917" height="875" alt="image" src="https://github.com/user-attachments/assets/9a2f150b-efa0-4b94-90c2-1660d754095b" />
 
 ---
 
 #### Screenshot 7 — Terminal showing a successful SSH login with the `ubuntu@...` prompt
 
-Add your screenshot here.
+<img width="1471" height="747" alt="image" src="https://github.com/user-attachments/assets/81331704-f897-4678-b70a-5d1f27afa623" />
 
 ---
 
