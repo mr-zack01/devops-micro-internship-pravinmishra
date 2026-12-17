@@ -20,19 +20,19 @@ Create `epicbook-vpc` (10.0.0.0/16) with a public subnet (10.0.1.0/24) and a pri
 
 #### Screenshot 1 — VPC details showing CIDR 10.0.0.0/16
 
-Add your screenshot here.
+<img width="1902" height="617" alt="image" src="https://github.com/user-attachments/assets/9b3878b0-1fa0-49e0-b186-131f527bb8e4" />
 
 ---
 
 #### Screenshot 2 — Subnets list showing both subnets and their CIDRs
 
-Add your screenshot here.
+<img width="1917" height="613" alt="image" src="https://github.com/user-attachments/assets/82ff157b-1676-407e-9311-4bf43024ff0a" />
 
 ---
 
 #### Screenshot 3 — Route table showing 0.0.0.0/0 → IGW and association with the public subnet
 
-Add your screenshot here.
+<img width="1907" height="870" alt="image" src="https://github.com/user-attachments/assets/25943ecb-73a5-445c-99dd-b8aad1db3ca3" />
 
 ---
 
