@@ -112,13 +112,13 @@ Create a private MySQL RDS instance in `epicbook-vpc` using a DB Subnet Group ov
 
 #### Screenshot 11 — RDS instance summary showing Publicly accessible: No
 
-Add your screenshot here.
+<img width="1916" height="872" alt="image" src="https://github.com/user-attachments/assets/0a24e7fb-3912-4420-bc3f-d51c4b49dd7d" />
 
 ---
 
 #### Screenshot 12 — Connectivity & security section showing the VPC and attached security group
 
-Add your screenshot here.
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/9be4d05d-6388-4922-bf84-789295887053" />
 
 ---
 
