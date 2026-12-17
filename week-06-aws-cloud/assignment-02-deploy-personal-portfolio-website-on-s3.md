@@ -20,7 +20,7 @@ Download or clone the portfolio website template from GitHub and confirm `index.
 
 #### Screenshot 1 — File Explorer or terminal showing the template folder contents with `index.html` visible
 
-Add your screenshot here.
+<img width="1537" height="987" alt="image" src="https://github.com/user-attachments/assets/11dcc477-8a00-4093-925b-6420b74e38ea" />
 
 ---
 
@@ -34,7 +34,7 @@ Create a globally unique S3 bucket in your chosen AWS region.
 
 #### Screenshot 2 — S3 bucket created screen showing the bucket name and region
 
-Add your screenshot here.
+<img width="1917" height="670" alt="image" src="https://github.com/user-attachments/assets/f5682a25-36d0-47b9-bfbe-237434ba8e3f" />
 
 ---
 
